@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Asset Management Dashboard</title>
+</head>
+<body>
+    <h1>Dashboard</h1>
+    <ul>
+        <li>Hardware: {{ hardware_count }}</li>
+        <li>Servers: {{ server_count }}</li>
+        <li>Mobiles: {{ mobile_count }}</li>
+        <li>Open Service Requests: {{ open_requests }}</li>
+    </ul>
+    <a href="{% url 'reports' %}">View Reports</a> | <a href="{% url 'service_request' %}">Submit Service Request</a>
+</body>
+</html>

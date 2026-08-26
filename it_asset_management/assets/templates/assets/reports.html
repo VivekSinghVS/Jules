@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Asset Reports</title>
+</head>
+<body>
+    <h1>Reports</h1>
+    <h2>Hardware</h2>
+    <ul>
+        {% for item in hardware %}
+            <li>{{ item.name }} ({{ item.serial_number }}) - {{ item.status }}</li>
+        {% empty %}
+            <li>No hardware assets found.</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Servers</h2>
+    <ul>
+        {% for server in servers %}
+            <li>{{ server.hostname }} ({{ server.ip_address }}) - {{ server.os }}</li>
+        {% empty %}
+            <li>No servers found.</li>
+        {% endfor %}
+    </ul>
+    <a href="{% url 'dashboard' %}">Back to Dashboard</a>
+</body>
+</html>

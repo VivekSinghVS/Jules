@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Submit Service Request</title>
+</head>
+<body>
+    <h1>Submit a Service Request</h1>
+    <form method="post">
+        {% csrf_token %}
+        <label for="requester">Name:</label><br>
+        <input type="text" id="requester" name="requester" required><br><br>
+        <label for="issue_description">Issue Description:</label><br>
+        <textarea id="issue_description" name="issue_description" rows="4" required></textarea><br><br>
+        <input type="submit" value="Submit Request">
+    </form>
+    <br>
+    <a href="{% url 'dashboard' %}">Back to Dashboard</a>
+</body>
+</html>
